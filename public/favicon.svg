@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#9c2d30" />
+  <rect x="3" y="3" width="58" height="58" rx="13.5" stroke="#d8a348" stroke-width="2.5" />
+  <!-- Yemeni stepped house silhouette -->
+  <path
+    d="M15 27L32 14L49 27V50H15V27Z"
+    fill="#fbf8f1"
+  />
+  <!-- White guss roof trim -->
+  <path
+    d="M12.5 27.5L32 12.5L51.5 27.5"
+    stroke="#d8a348"
+    stroke-width="3"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <!-- Iconic Qamariya arch window -->
+  <path
+    d="M25 27C25 23.134 28.134 20 32 20C35.866 20 39 23.134 39 27H25Z"
+    fill="#e09b2d"
+  />
+  <path d="M32 20V27M27.5 22.5L32 27L36.5 22.5" stroke="#fbf8f1" stroke-width="1.4" />
+  <!-- Arched cedar entrance doorway -->
+  <path
+    d="M27 50V37C27 34.2386 29.2386 32 32 32C34.7614 32 37 34.2386 37 37V50H27Z"
+    fill="#54331f"
+  />
+  <circle cx="34.2" cy="41.5" r="1.2" fill="#d8a348" />
+</svg>
